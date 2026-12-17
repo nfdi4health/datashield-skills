@@ -1,8 +1,8 @@
 {
   "name": "datashield-skills",
   "displayName": "DataSHIELD skills",
-  "version": "0.2.0",
-  "description": "Skills for developing DataSHIELD packages: client/server function pairs with disclosure control, DSLite tests, roxygen documentation the DataSHIELD way, design notes for new functions, and R code that fits the package.",
+  "version": "0.3.0",
+  "description": "Skills for developing DataSHIELD packages: client/server function pairs with disclosure control, DSLite tests, roxygen documentation the DataSHIELD way, design notes for new functions, R code that fits the package, and reviewing or hardening disclosure control against known attacks.",
   "author": {
     "name": "NFDI4Health",
     "url": "https://github.com/nfdi4health"

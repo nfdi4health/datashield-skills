@@ -11,6 +11,7 @@ NFDI4Health.
 | `roxygen-docs` | document client, server and utility functions the DataSHIELD way, with a multi-study example |
 | `r-code-style` | write or review package code so it fits the package: reuse before rewriting, few server round trips, readable names and layout |
 | `design-note` | draft a design note for a new function before coding: method, client/server split, what the server returns, disclosure analysis |
+| `disclosure-review` | review or harden a function's disclosure control — whether released functions can be chained to reconstruct individual-level data — and red-team a package against synthetic DSLite data |
 
 Claude uses a skill on its own when your request fits, or you call it
 directly, e.g. `/datashield-skills:dslite-tests`.
